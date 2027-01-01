@@ -6,7 +6,7 @@ description = "A rocker extension for installing the palanteer profiler in an ex
 readme = "README.md"
 license = "MIT"
 
-dependencies = ["rocker>=0.2.17"]
+dependencies = ["rocker>=0.4.0"]
 
 [project.urls]
 Source = "https://github.com/blooop/palanteer_rocker"
